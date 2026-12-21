@@ -280,7 +280,7 @@ int main() {
 
 	set_privilege_enabled(SE_SYSTEM_ENVIRONMENT_NAME, true);
 
-	printf("%-69s %d\n", "NtQuerySystemEnvironmentValueEx check:", (int)is_secure_boot_enabled_NtQuerySystemEnvironmentValueEx_check());
+	//printf("%-69s %d\n", "NtQuerySystemEnvironmentValueEx check:", (int)is_secure_boot_enabled_NtQuerySystemEnvironmentValueEx_check());
 	printf("%-69s %d\n", "NtQuerySystemInformation SystemSecureBootInformation check:", (int)is_secure_boot_enabled_NtQuerySystemInformation_check());
 	printf("%-69s %d\n", "NtQuerySystemInformation SystemSecureBootPolicyFullInformation check:", (int)is_secure_boot_enabled_secure_boot_policy_check());
 	printf("%-69s %d\n", "KUSER_SHARED_DATA DbgSecureBootEnabled check:", (int)is_secure_boot_enabled_KUSER_SHARED_DATA_check());
