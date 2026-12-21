@@ -1,6 +1,5 @@
-// awesome NT header files from the process hacker team
-// https://github.com/winsiderss/phnt
-#define PHNT_VERSION PHNT_WINDOWS_10
+// unfortunately the latest phnt headers are still a little outdated
+#define PHNT_VERSION PHNT_WINDOWS_11_25H2
 
 #include <phnt_windows.h>
 #include <phnt.h>
@@ -252,7 +251,6 @@ bool is_secure_boot_capable_NtQuerySystemInformation_check() {
 		);
 		if (!NT_SUCCESS(ok)) {
 			fprintf(stderr, "Ntqsi SystemSecureBootInformation has failed: %#lX\n", ok);
-			_flushall();
 			exit(EXIT_FAILURE);
 		}
 	}
