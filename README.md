@@ -1,5 +1,8 @@
-Simple example on vm with secure boot and native windows with secure boot disabled
+build the project with
 
-<img width="986" height="354" alt="image" src="https://github.com/user-attachments/assets/1cdf5fe7-e8bf-4480-a8dd-84dab0ed1b3b" />
+```
+cmake -S . -B build
+cmake --build build
+```
 
-building the project yourself requires phnt headers from https://github.com/winsiderss/phnt
+the NtQuerySystemEnvironmentValueEx check requires administrator privileges, the other ones can fully run from a basic user account
